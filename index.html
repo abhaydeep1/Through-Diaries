@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<title>Through Diaries</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo-box">
+        <img src="logo.png.jpg" class="logo">
+        <div>
+            <h2>Through Diaries</h2>
+            <p>Read. Feel. Review.</p>
+        </div>
+    </div>
+
+   <div class="nav-banner">
+    Curating stories.<br>
+    Capturing emotions.<br>
+    Sharing perspectives.
+
+    <input type="text" id="search" class="nav-search" placeholder="Search..." onkeyup="searchReview()">
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Through Diaries</h1>
+    <p>Read. Feel. Review.</p>
+</section>
+
+<!-- FORM -->
+<section class="form">
+    <h3>Add a New Review</h3>
+
+    <input type="text" id="title" placeholder="Book Title">
+    <input type="file" id="image">
+
+    <select id="rating">
+        <option value="">Rating</option>
+        <option>⭐</option>
+        <option>⭐⭐</option>
+        <option>⭐⭐⭐</option>
+        <option>⭐⭐⭐⭐</option>
+        <option>⭐⭐⭐⭐⭐</option>
+    </select>
+
+    <textarea id="review" placeholder="Write your review..."></textarea>
+
+    <button onclick="addReview()">Post Review</button>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews"></section>
+
+<script src="script.js"></script>
+</body>
+</html>
